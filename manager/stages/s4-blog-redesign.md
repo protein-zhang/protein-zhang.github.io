@@ -31,5 +31,5 @@
 
 ## 遗留
 
-- 需要在 push 后观察 GitHub Actions 是否完成 Pages 发布。
+- 已提交并推送：`d939e01 refactor: turn personal site into blog landing page`；需要继续观察 GitHub Actions 是否完成 Pages 发布。
 - `manager/skill.md` / `manager/SKILL.md` 在本次现场不存在；本次记录依据已加载的 project-manager 规则完成。
