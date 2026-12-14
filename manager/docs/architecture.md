@@ -13,11 +13,11 @@
 ## 目录结构
 ```
 src/
-├─ main.jsx / App.jsx        # 入口 / 根组件
+├─ main.tsx / App.tsx        # 入口 / 根组件
 ├─ index.css                 # 全局样式 + CSS 变量主题
-├─ content/site.js           # ★文章/简介/打字文案，发内容只改这里
-├─ hooks/useReveal.js        # IntersectionObserver 滚动渐显
-└─ components/               # Hero About Posts Contact Footer ParticleBackground(canvas粒子)
+├─ content/site.ts           # ★文章、分类、主题标签与首页文案，发内容只改这里
+├─ hooks/                    # hash 路由、主题和区块渐显
+└─ components/               # Hero Posts PostDetail Contact Footer ParticleBackground(canvas粒子)
 dist/                        # 构建产物（index.html + assets/*.css + assets/*.js）
 .github/workflows/deploy.yml # CI 自动构建部署
 manager/                     # 项目管理（project-manager 规则）

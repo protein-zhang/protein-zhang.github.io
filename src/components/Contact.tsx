@@ -7,10 +7,8 @@ interface ContactItem {
 }
 
 const contacts: ContactItem[] = [
-  { label: '微信', value: 'z1099281623' },
-  { label: 'QQ', value: '1099281623' },
   { label: '邮箱', value: '1099281623@qq.com', href: 'mailto:1099281623@qq.com' },
-  { label: 'GitHub', value: 'github.com/protein-zhang', href: 'https://github.com/protein-zhang' }
+  { label: '微信', value: 'z1099281623' }
 ]
 
 export default function Contact() {
@@ -21,7 +19,7 @@ export default function Contact() {
         <h2 className="sec-title">联系</h2>
         <div className="sec-line"></div>
         <div className="card contact-card">
-          <p className="c-tip">欢迎通过以下方式找到我</p>
+          <p className="c-tip">公开联系渠道仅保留邮箱和微信。</p>
           <div className="c-grid">
             {contacts.map((c) => (
               <div className="c-item" key={c.label}>

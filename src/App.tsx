@@ -1,7 +1,6 @@
 import ParticleBackground from './components/ParticleBackground.tsx'
 import ThemeToggle from './components/ThemeToggle.tsx'
 import Hero from './components/Hero.tsx'
-import About from './components/About.tsx'
 import Posts from './components/Posts.tsx'
 import PostDetail from './components/PostDetail.tsx'
 import Contact from './components/Contact.tsx'
@@ -21,7 +20,6 @@ export default function App() {
       <ParticleBackground theme={theme} />
       <ThemeToggle theme={theme} onToggle={toggle} />
       <Hero />
-      <About />
       <Posts onOpen={(i) => navigate({ name: 'post', index: i })} />
       <Contact />
       <Footer />

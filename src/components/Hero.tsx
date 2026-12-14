@@ -28,16 +28,16 @@ export default function Hero() {
   return (
     <header className="hero" ref={ref}>
       <div className="wrap">
-        <div className="chip"><span className="dot" />Hi，我是 · Hello, I&apos;m</div>
+        <div className="chip"><span className="dot" />个人博客 · NOTES &amp; PRACTICE</div>
         <h1>{profile.name}<span className="accent"> / {profile.handle}</span></h1>
         <p className="sub"><span>{text}</span><span className="cursor" /></p>
+        <p className="hero-description">{profile.description}</p>
         <div className="role-tags">
           {profile.tags.map(t => <span className="tag" key={t}>{t}</span>)}
         </div>
         <div className="cta">
-          <a className="btn primary" href="#posts">阅读文章</a>
-          <a className="btn" href="#about">关于我</a>
-          <a className="btn" href="#contact">联系</a>
+          <a className="btn primary" href="#posts">浏览记录</a>
+          <a className="btn" href="#contact">联系 DBJ</a>
         </div>
       </div>
       <style>{`
@@ -50,6 +50,7 @@ export default function Hero() {
         h1{font-size:clamp(44px,8vw,78px);font-weight:700;letter-spacing:-.02em;margin:26px 0 6px;line-height:1.05}
         h1 .accent{background:linear-gradient(120deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
         .sub{font-size:clamp(17px,2.4vw,21px);color:var(--muted);min-height:1.6em;font-weight:400}
+        .hero-description{max-width:620px;color:var(--muted);font-size:15px;line-height:1.9;margin-top:12px}
         .cursor{display:inline-block;width:2px;background:var(--accent);animation:blink .9s steps(1) infinite;margin-left:2px}
         @keyframes blink{50%{opacity:0}}
         .role-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(22px,4vw,34px)}
